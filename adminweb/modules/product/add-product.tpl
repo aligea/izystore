@@ -1,0 +1,379 @@
+ <div class="page-header">
+   <h3>Add Product</h3>
+ </div>
+<form class="form-horizontal" id="inputform" name="inputform" method="post" action="{$baseurl}/product/validate">
+  <div class="nav-tabs-custom">  
+    <ul class="nav nav-tabs" id="myTab">
+      <li class="active"><a href="#tabUtama">Utama</a></li>
+      <li><a href="#tabGambar">Gambar</a></li>
+      <li><a href="#tabLainnya">Lainnya</a></li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane active" id="tabUtama">
+        <div class="row">
+          <div class="col-md-6">
+
+            <div class="form-group">
+              <label class="col-md-4" for="tanggal">Tanggal</label>
+              <div class="col-md-8">
+                <div class="input-group">
+                  <input type="text" class="validate[] datepicker form-control" name="tanggal" id="tanggal" placeholder="Format : dd-mm-yyyy" value="{date('d-m-Y')}">
+                  <span class="input-group-btn">
+                    <a  class="btn btn-default" onclick="$('#tanggal').focus();"><i class="fa fa-calendar"></i></a>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="category">Category</label>
+              <div class="col-md-8">
+                <select name="category_id" id="category_id" class="select_chosen form-control">
+                {foreach from=$datacategory item=category}
+                  <option value="{$category.id}">{$category.parentcategory}{$category.name}</option>
+                {/foreach}
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="name">Nama Produk</label>
+              <div class="col-md-8">
+                <input type="text" name="name" id="name" placeholder="" class="validate[required] form-control" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="merek">Merek</label>
+              <div class="col-md-8">
+                <input type="text" name="merek" id="merek" placeholder="" class="validate[] form-control" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="simple">Ringkasan Produk</label>
+              <div class="col-md-8">
+                <textarea id="simple" name="simple" class="form-control"></textarea>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-md-6">
+
+            <div class="form-group">
+              <label class="col-md-4" for="price">Harga (Rp.)</label>
+              <div class="col-md-8">
+                <input type="text" name="price" id="price" placeholder="" class="validate[] angka form-control" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="special">Harga Spesial (Rp.)</label>
+              <div class="col-md-8">
+                <input type="text" name="special" id="special" placeholder="" class="validate[] angka form-control" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="berat">Berat (Kg)</label>
+              <div class="col-md-8">
+                <input type="text" name="berat" id="berat" placeholder="" class="validate[] angkakoma form-control" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="disc">Diskon (%)</label>
+              <div class="col-md-8">
+                <input type="text" name="disc" id="disc" placeholder="" class="validate[min[0], max[100]] angka form-control" value="0" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="col-md-4" for="qty">Qty (item)</label>
+              <div class="col-md-8">
+                <input type="text" name="qty" id="qty" placeholder="" class="validate[] angka form-control" value="10" />
+              </div>
+            </div>
+
+          </div>
+
+
+        </div>
+          <div class="row">
+            <div class="col-md-12">
+              <label class="label label-default">Tulis deskripsi produk disini : </label>
+              <textarea name="description" id="description" cols="30" rows="3" class="summernote">{str_replace('[baseurlroot]', $baseurlroot, $data.description)}</textarea>
+            </div>
+          </div>
+
+      </div>
+      <div class="tab-pane" id="tabGambar">
+        <div class="row">
+          <div class="col-md-6">
+
+
+            <div class="form-group">
+              <label for="images" class="col-md-4 control-label">Gambar Utama</label>
+              <div class="col-md-8">
+                <div class="input-group">
+                  <input type="text" class="favico form-control validate[required]" id="images" placeholder="url gambar" name="images" onchange="document.getElementById('view-images').src = this.value;">
+                  <span class="input-group-btn">
+                    <a href="javascript:browseImage('images');" class="btn btn-default" title="browse"><i class="fa fa-folder-open"></i></a>
+                  </span>
+                </div>
+                <img id="view-images" class="img-responsive img-thumbnail thumbnail" style="width:150px;height:120px;" />
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-md-6">
+
+
+            <div class="form-group">
+              <label for="images_additional" class="col-md-4 control-label">Gambar tambahan</label>
+              <div class="col-md-8">
+                <div class="input-group">
+                  <input type="text" class="favico form-control" id="images_additional" name="images_additional">
+                  <span class="input-group-btn">
+                    <a href="javascript:browseImage('images_additional');" class="btn btn-default" title="browse"><i class="fa fa-folder-open"></i></a>
+                    <a id="addImages" href="javascript:tambahGambar();" class="btn btn" title="Tambahkan gambar ini"><i class="fa fa-plus"></i></a>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <table class="table table-hover table-condensed ">
+              <tbody id="tabelgambar">
+              </tbody>
+            </table>
+
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane" id="tabLainnya">
+        <div class="row">
+
+          <div class="col-md-6">
+
+            <div class="form-group">
+              <label for="atribut_name" class="col-md-4">Nama Atribut ke 1</label>
+              <div class="col-md-8">
+                <select name="atribut_name" id="atribut_name" class="form-control">
+                  <option value="" selected="selected">Tidak ada atribut</option>
+                  {foreach from=$dataatribut item=attr}  
+                    <option value="{ucfirst($attr)}">{$attr}</option>
+                  {/foreach}
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="atribut_data" class="col-md-4">Data Atribut ke 1</label>
+              <div class="col-md-8">
+                <textarea name="atribut_data" id="atribut_data" class="form-control"></textarea>
+                <span class="help-block">Gunakan tanda ' ; ' (titik koma) sebagai pemisah </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="atribut2_name" class="col-md-4">Nama Atribut ke 2</label>
+              <div class="col-md-8">
+                <select name="atribut2_name" id="atribut2_name" class="form-control">
+                  <option value="" selected="selected">Tidak ada atribut</option>
+                  {foreach from=$dataatribut item=attr}  
+                    <option value="{ucfirst($attr)}">{$attr}</option>
+                  {/foreach}
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="atribut2_data" class="col-md-4">Data Atribut ke 2</label>
+              <div class="col-md-8">
+                <textarea name="atribut2_data" id="atribut2_data" class="form-control"></textarea>
+                <span class="help-block">Gunakan tanda ' ; ' (titik koma) sebagai pemisah </span>
+              </div>
+            </div>
+            
+          </div>
+
+
+          <div class="col-md-6">
+
+            <div class="form-group">
+              <label for="tag" class="col-md-4">Tag</label>
+              <div class="col-md-8">
+                <textarea name="tag" id="tag" class="form-control"></textarea>
+                <span class="help-block">Gunakan tanda ' ; ' (titik koma) sebagai pemisah </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="setadd" class="col-md-4">Status</label>
+              <div class="col-md-8">
+                <select name="status" id="status" class="form-control">
+                  <option value="Y">Tampilkan produk ini</option>
+                  <option value="N">Jangan tampilkan</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="setadd" class="col-md-4"></label>
+              <div class="col-md-4">
+                <label for="new" class="radio"><input type="checkbox" name="new" id="new" value="Y"  /> New Product</label>
+                <label for="featured" class="radio"><input type="checkbox" name="featured" id="featured" value="1" /> Featured Product</label>
+                <label for="terlaris" class="radio"><input type="checkbox" name="terlaris" id="terlaris" value="1" /> Produk Terlaris</label>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="row">
+    <div class="col-md-12">
+      <div class="box-footer" align="right">
+          <button type="submit" class="btn btn-primary" name="btnSubmit">Simpan</button>
+          <button type="button" class="btn btn-default" onclick="ajaxpage('{$baseurl}/product', 'Data Product')" title="View Data"><i class="fa fa-list"></i></button>
+      </div>
+    </div>
+  </div>
+</form>
+
+<!-- ======================================================== -->
+
+
+
+<script>
+var activeEditor = {};
+$(document).ready(function(){
+  {literal}
+  $('.datepicker').datepicker({
+    dateFormat : "dd-mm-yy",
+    altFormat: "yy-mm-dd"
+  });
+  {/literal}
+  $('.summernote').summernote({
+      height: 200,
+	  onImageUpload: function(files) {
+        sendFile(files[0], $(this));
+      },
+	  onFocus: function(event){
+	    activeEditor = $(this);
+	  }
+  });
+});
+</script>
+
+
+<style>
+.tab-content{
+overflow:hidden;
+}
+.nav-tabs{
+border:1px thin #000;;
+}
+</style>
+<script>
+  $('#myTab a').click(function(e) {
+	e.preventDefault();
+	$(this).tab('show');
+  });
+</script>
+
+
+<script>
+var autoId = 1;
+function hapusGambar(rowId){
+  var konfirm = confirm("Yakin hapus gambar ini ?");
+  if(!konfirm){
+    return;
+  }
+  $('#row_'+rowId).remove();
+}
+
+function tambahGambar(){
+  var urlgambar = $('#images_additional').val();
+  var tr = document.createElement('tr');
+  
+  if(urlgambar == ""){
+    toastr["error"]("Harap isi url gambar terlebih dahulu.");
+	return;
+  }
+  
+  tr.id = 'row_' + autoId;
+  tr.innerHTML += '<td><a class="cbox_single cboxElement" title="'+urlgambar+'" href="'+urlgambar+'">'+urlgambar+'</a><input type="hidden" name="imgadd['+autoId+']" id="imgadd_'+autoId+'" value="'+urlgambar+'" /></td>';
+  tr.innerHTML += '<td><a href="javascript:hapusGambar(\''+autoId+'\');" title="Hapus gambar ini"><i class="icon icon-remove"></i></a></td>';
+  autoId++;
+  $('#tabelgambar').append(tr);
+  $('#images_additional').val(null);
+}
+</script>
+
+<script>
+$(document).ready(function(){
+  $("#inputform").validationEngine({
+    ajaxFormValidation : true,
+	onBeforeAjaxFormValidation : function(formElm){
+	  disableThisForm(formElm);
+	},
+	onAjaxFormComplete : function(status, form, json, options){
+	  activateThisForm(form);
+	  if(status === true){
+	    submitForm(form);
+	  }
+	}
+  });
+  //$('#berat').number(true, 2);
+  //$('#disc').number(true, 2);
+});
+
+function submitForm(formElm){
+  var konfirm = confirm('Yakin simpan data ini?');
+  if(!konfirm){
+    return false;
+  }  
+  $.ajax({
+    url : '{$baseurl}/product/query-insert',	
+    type:'POST',
+	data : $(formElm).serialize(),
+	beforeSend : function(){
+	  disableThisForm(formElm);
+	},
+	complete : function(){
+	  activateThisForm(formElm);
+	},
+	error : function(response){
+	  toastr["error"](response.statusText);
+	},
+	success: function(response){
+	  var result = $.trim(response);
+	  if(result == 'berhasil'){
+	    toastr["success"]("Berhasil disimpan.");
+		$(formElm)[0].reset();
+		$('.summernote').code('');
+	  }else{
+	  	toastr["error"](response);
+	  }
+	}
+  });
+}
+function disableThisForm(formElm){
+	var btnsave = $(formElm).find("[type=submit]");
+	btnsave.attr('disabled', 'disabled');
+	$('#loader-form').show();
+}
+function activateThisForm(formElm){
+	var btnsave = $(formElm).find("[type=submit]");
+	btnsave.removeAttr('disabled', 'disabled');
+	$('#loader-form').hide();
+}
+</script>
+

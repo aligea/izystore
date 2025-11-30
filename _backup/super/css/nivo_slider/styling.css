@@ -1,0 +1,117 @@
+/* STYLING STYLE 01 */
+/* -- BASIC & LAYOUT ELEMENTS */
+#slide-wrapper {
+  overflow: hidden;
+  padding: 0 10px;
+}
+
+/* -- XFADE CORE */
+#slide {
+  height: 115px; /* Important setup */
+}
+
+/* -- STYLING THE COMPONENTS */
+/* Blocks layout */
+#slide-wrapper {
+  width: 620px;
+  margin: auto;
+  position: relative;
+}
+/* The xFade wrapper */
+#slide-wrapper .xfade {
+  position: relative;
+}
+/* The xFade slide container */
+#slide-wrapper .xfade-container {
+  padding: 9px;
+  background: #fff;
+  border: 1px solid #e7ebec;
+}
+/* Slide items */
+#slide ul {
+  list-style: none;
+  height: 300px;
+  padding: 0;
+  margin: 0;
+}
+#slide li {
+  position: relative;
+}
+#slide li a,
+#slide li img {
+  display: block;
+}
+/* Slide previous & next */
+#slide-wrapper .xfade .prev,
+#slide-wrapper .xfade .next {
+  display: block;
+  width: 24px;
+  height: 45px;
+  position: absolute;
+  top: 140px;
+  background-image: url(images/controls.png);
+  background-repeat: no-repeat;
+  text-indent: -131313px;
+  z-index: 6;
+}
+#slide-wrapper .xfade .prev {
+  left: -5px;
+}
+#slide-wrapper .xfade .next {
+  right: -5px;
+  background-position: -28px 0;
+}
+/* Slide navigation */
+#slide-wrapper .xfade nav {
+  overflow: hidden;
+  margin-top: 10px;
+  float: right;
+}
+#slide-wrapper .xfade nav ul {
+  margin: 0;
+  padding: 0;
+}
+#slide-wrapper .xfade nav li {
+  display: inline;
+  float: left;
+  margin-left: 3px;
+}
+#slide-wrapper .xfade nav a {
+  width: 13px;
+  height: 13px;
+  display: block;
+  background: url(images/controls.png) -26px -45px no-repeat;
+  text-indent: -131313px;
+}
+#slide-wrapper .xfade nav a.current {
+  background-position: -39px -45px;
+}
+
+/* -- PAGE ELEMENTS (not related to xFade) */
+#slide-wrapper #slide .caption {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, .5);
+  color: #fff;
+  padding: 10px;
+  width: 100%;
+  display: none;
+}
+#slide-wrapper #playback {
+  display: block;
+  width: 13px;
+  height: 13px;
+  background-image: url(images/controls.png);
+  background-repeat: no-repeat;
+  text-indent: -131313px;
+  margin-top: 10px;
+}
+#slide-wrapper .play {
+  background-position: 0 -45px;
+}
+#slide-wrapper .pause {
+  background-position: -13px -45px;
+}
+#append {
+  text-align: center;
+}

@@ -1,0 +1,377 @@
+/* CSS Document */
+@font-face {
+	font-family: ds-digi;
+	src: url('../font/DS-DIGI.ttf');
+}
+
+#loadinfo {
+color:red;
+}
+
+#imgbox {
+border:10px solid #ccc;
+margin:10px 0px 0px 0px;
+padding:0px;
+width:180;
+height:160;
+overflow:hidden;
+}
+
+.hari {
+line-height:10px;
+padding-top:13px;
+font-size:14px;
+}
+
+div.error {
+     color:red;
+}
+
+h4.jam {
+font-family:ds-digi;
+letter-spacing:3px;
+font-size:36px;
+line-height:28px;
+margin-right:50px;
+}
+
+.special {
+line-height:18px;
+}
+
+.nobg {
+background:none;
+}
+
+.nomargin{
+	margin:0px; padding:0px; width:100%;
+}
+
+.border1 {
+border:1px solid #ccc;
+}
+
+body .nopadding {
+padding:0px;
+}
+
+.body .m-top10 {
+margin-top:10px;
+}
+
+body .m-top20 {
+margin-top:20px;
+}
+
+body .m-top30 {
+margin-top:30px;
+}
+
+body .m-left5 {
+margin-left:5px;
+}
+
+body .m-left10 {
+margin-left:10px;
+}
+
+body .m-left20 {
+margin-left:20px;
+}
+
+body .m-left30 {
+margin-left:30px;
+}
+
+body .m-right5 {
+margin-right:5px;
+}
+
+body .m-right10 {
+margin-right:10px;
+}
+
+body .m-right20 {
+margin-right:20px;
+}
+
+body .m-right30 {
+margin-right:30px;
+}
+
+body .m-bottom10 {
+margin-bottom:10px;
+}
+
+body .m-bottom20 {
+margin-bottom:20px;
+}
+
+body .m-bottom30 {
+margin-bottom:30px;
+}
+
+body .m-bottom5 {
+margin-bottom:5px;
+}
+
+body .fleft {
+float:left;
+}
+
+body .fright {
+float:right;
+}
+
+body .pad10 {
+padding:10px;
+}
+
+body .padding3 {
+padding:3px;
+}
+
+.p-top16 {
+padding-top:16px;
+}
+
+.heading_style1 {
+-moz-border-radius:10px 10px 0px 0px;
+-webkit-border-radius:10px 10px 0px 0px;
+border-radius:10px 10px 0px 0px;
+line-height:20px;
+}
+
+.headbar{
+	background-image:url(../images/bg_kulit.jpg);
+	background-repeat:repeat;
+	margin:0px;
+	margin-bottom:20px;
+	height:70px;
+	color:#fff;
+}
+
+.but_datalist {
+float:right;
+margin-right:5px;
+}
+
+.bg_autuser {
+font-size:12px;
+height:371px;
+background-color:#f3f3f3;
+background-image:url(../images/bg_autuser.jpg);
+background-repeat:repeat-x;
+background-position:bottom;
+-moz-border-radius:10px;
+-webkit-border-radius:10px;
+border-radius:10px;
+-moz-box-shadow:5px 5px 10px #999;
+}
+
+.bg_autuser ul li {
+background-image:url(../images/line1.jpg);
+background-position:bottom;
+background-repeat:repeat-x;
+line-height:25px;
+list-style-position:inside;
+margin-right:15px;
+}
+
+a.autuser_on {
+color:red;
+}
+
+a.autuser_off {
+color:#00ff00;
+}
+
+/*button , .tombol{
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+	-moz-box-shadow:0px 0px 2px rgba(0,0,0,0.4);
+	-webkit-box-shadow:0px 0px 2px rgba(0,0,0,0.4);
+
+	color:rgba(0,0,0,0.9);
+	text-shadow:1px 1px 0px rgba(255,255,255,0.8);
+	border:1px solid rgba(0,0,0,0.5);
+	
+	background:-webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1)));
+	background:-moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1));
+
+	padding:3px;
+}*/
+
+/* ----------------- color style */
+.color1 {
+color:#666;
+}
+
+.color2 {
+color:#ccc;
+}
+
+/*------------------  css untuk overlay  */
+        .overlay{
+            background:transparent url(images/overlay.png) repeat top left;
+            position:fixed;
+            top:0px;
+            bottom:0px;
+            left:0px;
+            right:0px;
+            z-index:100;
+        }
+        .boxOverlay{
+            position:fixed;
+            top:-200px;
+            left:30%;
+            right:30%;
+            background-color:#fff;
+            color:#7F7F7F;
+            padding:20px;
+            border:2px solid #ccc;
+            -moz-border-radius: 20px;
+            -webkit-border-radius:20px;
+            -khtml-border-radius:20px;
+            -moz-box-shadow: 0 1px 5px #333;
+            -webkit-box-shadow: 0 1px 5px #333;
+            z-index:101;
+        }
+        .boxOverlay h1{
+            border-bottom: 1px dashed #7F7F7F;
+            margin:-20px -20px 0px -20px;
+            padding:10px;
+            background-color:#FFEFEF;
+            color:#EF7777;
+            -moz-border-radius:20px 20px 0px 0px;
+            -webkit-border-top-left-radius: 20px;
+            -webkit-border-top-right-radius: 20px;
+            -khtml-border-top-left-radius: 20px;
+            -khtml-border-top-right-radius: 20px;
+        }
+        a.boxclose{
+            float:right;
+            width:26px;
+            height:26px;
+            background:transparent url(images/cancel.png) repeat top left;
+            margin-top:-30px;
+            margin-right:-30px;
+            cursor:pointer;
+        }
+
+
+#breadcrumbs {         
+height:2.7em; 
+}
+
+#breadcrumbs li {         
+float:left;         
+line-height:2.7em;         
+color:#777;        
+padding-left:.7em;
+margin:0; padding:0; 
+margin-right:5px;       
+}
+
+
+
+#breadcrumbs li a {         
+display:block;        
+padding:0 0px 0 0;         
+}
+
+#breadcrumbs li a:link, #breadcrumbs li a:visited {         
+color:#777;         
+text-decoration:none;
+}
+
+#breadcrumbs{
+	list-style:none;
+}
+
+a:link, a:visited,      
+#breadcrumbs li a:hover,
+#breadcrumbs li a:focus {
+        color:#222
+}
+
+.width_387 {
+width:387px;
+}
+
+.browse_crop {
+width:75%;
+float:left;
+margin-right:5px;
+}
+
+/* ----------------------------------------------------- untuk warna / for color */
+
+.abu2 {
+color:#ccc;
+}
+
+.putih {
+color:#fff;
+}
+
+/* border */
+.border1 {
+border:1px solid #c7d6df;
+}
+
+/* --------------------------------------------- Search product */
+#srcproduk {
+background:url(../images/bg_srcproduk.png) repeat-x;
+height:66px;
+margin:0 auto;
+color:#4879a6;
+font-size:16px;
+font-weight:bold;
+}
+
+#srcproduk td {
+padding-left:20px;
+vertical-align:middle;
+}
+
+#srcproduk .txt_srcproduk {
+width:205px;
+height:37px;
+border:none;
+background:url(../images/txt_srcproduk.png) no-repeat;
+padding:0;
+}
+
+#srcproduk .but_srcproduk {
+width:93px;
+height:36px;
+background:none;
+border:none;
+cursor:pointer;
+background:url(../images/but_srcproduk2.png) top no-repeat;
+}
+
+#srcproduk .but_srcproduk:hover {
+background-position:bottom;
+}
+
+/* ---------------------------------------------------- Saving Screen */
+.saving_screen {
+margin:auto;
+margin-left:4%;
+background-color:#f3f3f3;
+-moz-border-radius:10px;
+-webkit-border-radius:10px;
+border-radius:10px;
+padding:5px;
+text-align:center;
+
+position:fixed;
+top:50%;
+left:45%;
+z-index:999;
+}
+
+
+/* ---------------------------------------------------- Saving Screen */

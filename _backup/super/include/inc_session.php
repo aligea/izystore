@@ -1,0 +1,14 @@
+<?php
+session_start();
+$_SESSION['nama'];
+$_SESSION['alamat'];
+$_SESSION['sex'];
+$_SESSION['kota'];
+$_SESSION['kabupaten'];
+$_SESSION['kecamatan'];
+$_SESSION['negara'];
+$_SESSION['kodepos'];
+$_SESSION['phone'];
+$_SESSION['hp'];
+$_SESSION['ym'];
+?>

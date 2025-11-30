@@ -1,0 +1,218 @@
+<?php /* Smarty version Smarty-3.0.8, created on 2015-11-04 12:12:05
+         compiled from "E:\xampp-php5.4\htdocs\izystore\super/modules/transaction/edit-transaction.tpl" */ ?>
+<?php /*%%SmartyHeaderCode:22847563993a5d58690-98408313%%*/if(!defined('SMARTY_DIR')) exit('no direct access allowed');
+$_smarty_tpl->decodeProperties(array (
+  'file_dependency' => 
+  array (
+    'e591af861cf74a07d2d5d6905c5610db9ff16c5f' => 
+    array (
+      0 => 'E:\\xampp-php5.4\\htdocs\\izystore\\super/modules/transaction/edit-transaction.tpl',
+      1 => 1446613908,
+      2 => 'file',
+    ),
+  ),
+  'nocache_hash' => '22847563993a5d58690-98408313',
+  'function' => 
+  array (
+  ),
+  'has_nocache_code' => false,
+)); /*/%%SmartyHeaderCode%%*/?>
+<form class="form-horizontal" id="inputform" name="inputform" method="post" action="<?php echo $_smarty_tpl->getVariable('baseurl')->value;?>
+/confpayment/validate">
+<input type="hidden" id="id" name="id" value="<?php echo $_smarty_tpl->getVariable('data')->value['header']['id'];?>
+" />
+  <fieldset class="well">
+  <p class="f_legend">Edit Payment Confirmation</p>
+  <div class="row-fluid">
+    <div class="span6">
+
+       <div class="control-group">
+          <label for="nofak" class="control-label">No Faktur</label>
+          <div class="controls">
+            <input type="text" id="nofak" value="<?php echo $_smarty_tpl->getVariable('data')->value['header']['inv_no'];?>
+" name="nofak" class="validate[required]"  disabled>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="email" class="control-label">Email</label>
+          <div class="controls">
+            <input type="text" id="email" value="<?php echo $_smarty_tpl->getVariable('data')->value['header']['email'];?>
+" name="email" class="validate[required,email]" >
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="tracking" class="control-label">Tracking Number</label>
+          <div class="controls">
+            <input type="text" id="tracking" value="<?php echo $_smarty_tpl->getVariable('data')->value['header']['tracking'];?>
+" name="tracking" >
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="tanggal" class="control-label">Deliver Date</label>
+          <div class="controls">
+            <input type="text" id="tanggal" name="tanggal"  value="<?php echo $_smarty_tpl->getVariable('data')->value['tanggal'];?>
+" placeholder="Format : dd-mm-yyyy" class="validate[] datepickers" />
+          </div>
+        </div>
+
+
+        <div class="control-group">
+          <label for="status" class="control-label">Status</label>
+          <div class="controls">
+            <select id="status" name="status" class="validate[required]">
+              <option value="0" <?php if ($_smarty_tpl->getVariable('data')->value['header']['status']==0){?> selected="selected" <?php }?> >Pending</option>
+              <option value="1" <?php if ($_smarty_tpl->getVariable('data')->value['header']['status']==1){?> selected="selected" <?php }?> >Processing</option>
+              <option value="2" <?php if ($_smarty_tpl->getVariable('data')->value['header']['status']==2){?> selected="selected" <?php }?> >Confirm</option>
+              <option value="3" <?php if ($_smarty_tpl->getVariable('data')->value['header']['status']==3){?> selected="selected" <?php }?> >Done</option>
+              <option value="4" <?php if ($_smarty_tpl->getVariable('data')->value['header']['status']==4){?> selected="selected" <?php }?> >Reject</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="controls">
+            <button type="submit" class="btn btn-primary" name="btnSubmit">Simpan</button>
+            <button type="button" class="btn" onclick="ajaxpage('<?php echo $_smarty_tpl->getVariable('baseurl')->value;?>
+/confpayment', 'Payment confirmation')" title="View Data"><i class="splashy-view_list"></i></button>
+            <span id="loader-form" style="display:none;">Loading, please wait...</span>
+          </div>
+        </div>
+   
+    </div>
+    <div class="span6">
+    
+    </div>
+  </div>
+  <p class="f_legend">Details Transaction</p>
+  <div class="row-fluid">
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead>
+          <tr>
+            <th width="10">No.</th>
+            <th>Nama Barang</th>
+            <th>Qty</th>
+            <th>@Harga</th>
+            <th>Disc</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+        
+        <?php $_smarty_tpl->tpl_vars['no'] = new Smarty_variable(1, null, null);?>
+        <?php  $_smarty_tpl->tpl_vars['detail'] = new Smarty_Variable;
+ $_from = $_smarty_tpl->getVariable('data')->value['detail']; if (!is_array($_from) && !is_object($_from)) { settype($_from, 'array');}
+if ($_smarty_tpl->_count($_from) > 0){
+    foreach ($_from as $_smarty_tpl->tpl_vars['detail']->key => $_smarty_tpl->tpl_vars['detail']->value){
+?>
+        <tr>
+          <td><?php echo $_smarty_tpl->getVariable('no')->value;?>
+.</td>
+          <td><a href="<?php echo $_smarty_tpl->getVariable('baseurlroot')->value;?>
+/product/<?php echo $_smarty_tpl->tpl_vars['detail']->value['alias'];?>
+.html" target="_blank"><?php echo $_smarty_tpl->tpl_vars['detail']->value['nama_barang'];?>
+</a></td>
+          <td style="text-align:right;"><?php echo number_format($_smarty_tpl->tpl_vars['detail']->value['qty']);?>
+</td>
+          <td style="text-align:right;"><?php echo number_format($_smarty_tpl->tpl_vars['detail']->value['harga']);?>
+</td>
+          <td style="text-align:right;"><?php echo number_format($_smarty_tpl->tpl_vars['detail']->value['disc']);?>
+</td>
+          <td style="text-align:right;"><?php echo number_format($_smarty_tpl->tpl_vars['detail']->value['totalharga']);?>
+</td>
+        </tr>
+        <?php $_smarty_tpl->tpl_vars['no'] = new Smarty_variable($_smarty_tpl->getVariable('no')->value+1, null, null);?>
+        <?php }} ?>
+        </tbody>
+        
+        <tfoot>
+          <tr>
+            <td colspan="5">Subtotal :</td>
+            <td style="text-align:right;"><?php echo number_format($_smarty_tpl->getVariable('data')->value['header']['total']);?>
+</td>
+          </tr>
+          <tr>
+            <td colspan="5">Ongkos kirim (<?php echo $_smarty_tpl->getVariable('data')->value['header']['kulirservice'];?>
+ - <?php echo $_smarty_tpl->getVariable('data')->value['header']['totalberat'];?>
+ Kg.) :</td>
+            <td style="text-align:right;"><?php echo number_format($_smarty_tpl->getVariable('data')->value['header']['ongkir']);?>
+</td>
+          </tr>
+          <tr>
+            <td colspan="5">Grand total :</td>
+            <td style="text-align:right;"><?php echo number_format($_smarty_tpl->getVariable('data')->value['header']['grandtotal']);?>
+</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+  
+  </fieldset>
+</form>
+<script>
+$(document).ready(function(){
+  
+  $('.datepickers').datepicker({dateFormat : "dd-mm-yy"});
+  
+  $("#inputform").validationEngine({
+    ajaxFormValidation : true,
+  onBeforeAjaxFormValidation : function(formElm){
+    disableThisForm(formElm);
+  },
+  onAjaxFormComplete : function(status, form, json, options){
+    activateThisForm(form);
+    if(status === true){
+      submitForm(form);
+    }
+  }
+  });
+  //$('#berat').number(true, 2);
+  //$('#disc').number(true, 2);
+});
+
+function submitForm(formElm){
+  var konfirm = confirm('Yakin simpan data ini?');
+  if(!konfirm){
+    return false;
+  }  
+  $.ajax({
+    url : '<?php echo $_smarty_tpl->getVariable('baseurl')->value;?>
+/confpayment/query-update',  
+    type:'POST',
+  data : $(formElm).serialize(),
+  beforeSend : function(){
+    disableThisForm(formElm);
+  },
+  complete : function(){
+    activateThisForm(formElm);
+  },
+  error : function(response){
+    toastr["error"](response.statusText);
+  },
+  success: function(response){
+    var result = $.trim(response);
+    if(result == 'berhasil'){
+      toastr["success"]("Berhasil disimpan.");
+    //$(formElm)[0].reset();
+    }else{
+      toastr["error"](response);
+    }
+  }
+  });
+}
+function disableThisForm(formElm){
+  var btnsave = $(formElm).find("[type=submit]");
+  btnsave.attr('disabled', 'disabled');
+  $('#loader-form').show();
+}
+function activateThisForm(formElm){
+  var btnsave = $(formElm).find("[type=submit]");
+  btnsave.removeAttr('disabled', 'disabled');
+  $('#loader-form').hide();
+}
+</script>
+

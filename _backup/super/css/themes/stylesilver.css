@@ -1,0 +1,93 @@
+/* begin header */
+div.container-header{
+	height:70px; background-image:url(stylesilver/bg-header-silver03.jpg);
+	background-repeat:repeat-x; width:100%; border-bottom:1px solid #535353;
+}
+/* end header */
+
+ul.topnav li {
+float:left;
+}
+
+ul.topnav a.tabnav-active { /* tab pada posisi aktif */
+display:block;
+color:#000;
+width:150px;
+line-height:30px;
+text-align:center;
+background-color:#fff;
+margin:40px 5px 0px 5px;
+-moz-border-radius-topright:10px; -webkit-border-top-right-radius:10px; border-top-right-radius:10px;
+-moz-border-radius-topleft:10px; -webkit-border-top-left-radius:10px; border-top-left-radius:10px;
+}
+
+a.tabnav-inactive { /* tab pada posisi tidak aktif */
+display:block;
+width:170px;
+line-height:30px;
+text-align:center;
+margin:40px 20px 0px 20px;
+-moz-border-radius-topright:10px; -webkit-border-top-right-radius:10px; border-top-right-radius:10px;
+-moz-border-radius-topleft:10px; -webkit-border-top-left-radius:10px; border-top-left-radius:10px;
+}
+
+a.tabnav-inactive:hover { /* tab pada posisi non-aktif di hover */
+background-color:#f2f2f2;
+color:#000;
+}
+
+/* untuk content */
+a.ruler + a.ruler {
+display:block;
+width:175px;
+float:left;
+background-image:url(stylesilver/line-silver.jpg);
+background-repeat:no-repeat;
+background-position:left;
+color:#666;
+}
+
+div.content {
+background-image:url(../themes/stylesilver/bg-topnav03.jpg); /* untuk mengganti background topnav */
+background-color:#000;
+min-height:70px;
+}
+
+ul.icon {
+display:block;
+float:left;
+margin:10px 0px 10px 20px;
+padding:10px;
+}
+
+ul.icon:hover {
+background-color:#000; /* keadaan background saat didekati mouse */
+-moz-border-radius:10px; -webkit-border-radius:10px; border-radius:10px;
+color:#fff;
+}
+
+li.iconlink img {
+float:left;
+}
+
+div.namalink {
+width:80px;
+float:left;
+margin-left:10px;
+}
+
+ul.inposition {
+background-color:#000; /* keadaan background saat didekati mouse */
+-moz-border-radius:10px; -webkit-border-radius:10px; border-radius:10px;
+color:#fff;
+}
+
+
+/* ul.icon span {
+color:#666;
+}
+
+untuk content */
+
+
+

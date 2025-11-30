@@ -1,0 +1,58 @@
+<?php
+	include("../../koneksi/koneksi.php");
+	include("../../class/module.php");
+	
+	$idParent = $_POST["idAyah"];
+	$file = $_FILES["image"];
+	$namaCat = $_POST["namaCat"];
+	$tanggal = date("Y-m-d");
+	//$imageDir	= "../../images/gallery/";
+	
+	if($file["name"] == "")
+		exit;
+	//echo("<h3>" . $idParent . "</h3>");
+	
+	// 1. Defenisikan yang kita butuhkan
+	$file_dest		= "../../../images/gallery/";
+	$file_dest_save	= "../images/gallery/";
+	// end 1. ---------------------------
+	
+	// 1. cont. tentukan folder dimana akan diupload
+	$sql_ayah = "SELECT * FROM tb_catgallery WHERE id = " . $idParent;
+	$res_ayah = mysql_query($sql_ayah);
+	$ds_ayah = mysql_fetch_array($res_ayah);
+	if($ds_ayah["parent_id"] == 0){
+		$file_dest .= str_replace(" ", "_", $ds_ayah["folder"]) . "/";
+		$file_dest_save .= str_replace(" ", "_", $ds_ayah["folder"]) . "/";
+	}
+	else{
+		$sql_ayah2 = "SELECT * FROM tb_catgallery WHERE id = " . $ds_ayah["parent_id"];
+		$res_ayah2 = mysql_query($sql_ayah2);
+		$ds_ayah2 = mysql_fetch_array($res_ayah2);
+		$file_dest .= str_replace(" ", "_", $ds_ayah2["folder"]) . "/" . str_replace(" ", "_", $ds_ayah["folder"]) . "/";
+		$file_dest_save .= str_replace(" ", "_", $ds_ayah2["folder"]) . "/" . str_replace(" ", "_", $ds_ayah["folder"]) . "/";
+	}
+	// end 1. cont ---------------------------------
+	
+	// 2. Upload filenya terlebih dahulu
+	echo($file["tmp_name"] . "<br>" . $file_dest . $file["name"]);
+	move_uploaded_file($file["tmp_name"], $file_dest . $file["name"]);
+	// end 2. --------------------------
+	
+	// 3. Simpan ke database
+	$sql = "INSERT INTO tb_gallery(name, tanggal, images, images_large) VALUES('" . $namaCat . "', '" . $tanggal . "', '" . $file_dest_save . $file["name"] . "', '" . $file_dest_save . $file["name"] . "')";
+	mysql_query($sql);
+	
+	$sql2 = "INSERT INTO tb_gallery_catgallery(gallery_id, category_id) VALUES((SELECT MAX(id) FROM tb_gallery), '" . $idParent . "')";
+	echo($sql2);
+	mysql_query($sql2);
+	// end 3. --------------
+	
+	// 4. call the finishing function
+	echo("
+		<script language=\"javascript\" type=\"text/javascript\">
+			window.top.window.finish();
+		</script> 
+	");
+	// end 4. -----------------------
+?>

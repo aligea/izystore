@@ -1,0 +1,20 @@
+Modification 23-09-2011    Export Import Template CSV (Doing Backup Module)
+Modification 08-10-2011	   Additional Images
+			   Status CSV selected 
+			   Busy
+			   Crop
+Modification 08-10-2011	   Tombol Type dihapus
+
+
+/* script tooltip yang dihapus */
+		<script type='text/javascript'>
+          $(document).ready(function() {
+            $('.west').tipsy({gravity: 'w'});
+            $('.north').tipsy({gravity: 'n'});
+            $('.south').tipsy({gravity: 's'});
+            $('.east').tipsy({gravity: 'e'});
+          });
+          
+        </script>
+
+

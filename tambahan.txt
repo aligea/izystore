@@ -1,0 +1,24 @@
+pada saat ringkasan belanja sebelum pembayaran 
+"Pastikan kembali detil barang belanjaan Anda. Jika masih ada yang ingin diubah, silakan klik tombol "Keranjang Belanja". Dan jika sudah yakin, lanjutkan dengan klik tombol "Bayar" untuk menyelesaikan transaksi Anda."
+
+pada saat selesai checkout
+"Terima kasih, Anda telah berhasil melakukan checkout pemesanan dengan memilih pembayaran transfer manual.
+
+Jumlah yang harus dibayar	Rp 132.054
+
+>>Konfirmasi Pembayaran<<
+"
+
+
+Agar pesanan Anda dapat diproses oleh penjual, ikuti langkah berikut ini:
+1. Transfer sejumlah Rp 132.054 ke salah satu nomor rekening Tokopedia di bawah ini:
+
+tampilkan no rekening penjual
+
+2. Setelah melakukan transfer, segera lakukan Konfirmasi Pembayaran. 
+
+3. Pembayaran tanpa melakukan konfirmasi tidak dapat kami proses lebih lanjut. 4. Pastikan Anda mengisi data yang tepat saat melakukan konfirmasi pembayaran.
+Pesanan akan otomatis dibatalkan dalam waktu 2 hari jika Anda tidak melakukan pembayaran dan konfirmasi pembayaran.
+
+beritahu email tagihan juga telah dikirimkan ke email pembeli, "anda dapat melihat invoce didalam kotak masuk email anda, silahkan di cek"
+

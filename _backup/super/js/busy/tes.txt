@@ -1,0 +1,7 @@
+var that = $("#but_buy"+id).busy(); 
+
+untuk delay sekian detik
+setTimeout(	function() { that.busy("hide"); }, 2000);
+
+langsung hide
+that.busy("hide")

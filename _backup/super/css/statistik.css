@@ -1,0 +1,41 @@
+div.dash_stat {
+height:107px;
+background:url(../images/bg_statistik.jpg) repeat-x;
+padding:15px;
+font-size:12px;
+color:#000;
+-moz-border-radius:10px;
+-webkit-border-radius:10px;
+-o-border-radius:10px;
+-khtml-border-radius:10px;
+border-radius:10px;
+-moz-box-shadow:-4px 4px 4px #c7c6c6;
+-webkit-box-shadow:-4px 4px 4px #c7c6c6;
+-o-box-shadow:-4px 4px 4px #c7c6c6;
+-kahtml-box-shadow:-4px 4px 4px #c7c6c6;
+box-shadow:-4px 4px 4px #c7c6c6;
+}
+
+.stat_head {
+text-transform:uppercase;
+color:#045878;
+font-weight:500;
+float:left;
+margin-bottom:10px;
+}
+
+.stat_content tr {
+margin-left:0;
+margin-left:15px;
+color:#8d8d8d;
+line-height:20.17px;
+}
+
+.stat_content tr+tr {
+background:url(../images/bg_border_stat.png) repeat-x top;
+}
+
+.stat_content td a {
+font-weight:normal;
+}
+

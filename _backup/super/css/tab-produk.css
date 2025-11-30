@@ -1,0 +1,63 @@
+.headercontainer {
+margin:0;
+margin-bottom:2px;
+}
+
+.hdg_tab, .hdg_tab li {
+margin:0; padding:0;
+list-style:none;
+} 
+
+.hdg_tab a {
+min-width:70px;
+line-height:30px;
+margin-right:5px;
+padding:0 10px;
+display:block;
+position:relative;
+top:3px;
+background:#00386e;
+color:#fff;
+text-transform:uppercase;
+border:1px solid #00386e;
+border-bottom:none;
+font-size:10px;
+text-decoration:none;
+float:left;
+text-align:center;
+
+-moz-border-radius:5px 5px 0 0;
+-o-border-radius:5px 5px 0 0;
+-webkit-border-radius:5px 5px 0 0;
+-khmtl-border-radius:5px 5px 0 0;
+-ms-border-radius:5px 5px 0 0;
+border-radius:5px 5px 0 0;
+
+-moz-box-shadow:0px -2px 3px #eaeaea;
+-o-box-shadow:0px -2px 3px #eaeaea;
+-webkit-box-shadow:0px -2px 3px #eaeaea;
+-khtml-box-shadow:0px -2px 3px #eaeaea;
+-ms-box-shadow:0px -2px 3px #eaeaea;
+box-shadow:0px -2px 3px #eaeaea;
+
+-moz-transition-duration:0.5s;
+-o-transition-duration:0.5s;
+-webkit-transition-duration:0.5s;
+transition-duration:0.5s;
+}
+
+ul#tabproduk .current a {
+background:#fcfcfc;
+color:#808080;
+border:1px solid #eaeaea;
+border-bottom:none;
+}
+
+.body_tab {
+margin:0 auto;
+padding:0 13px;
+padding-bottom:10px;
+padding-top:13px;
+border:1px solid #ddd;
+}
+

@@ -1,0 +1,64 @@
+table#viewdata {
+	color:#000;
+	font-size:12px;
+	font-family:arial;
+	white-space:nowrap;
+	border-collapse:collapse;
+	width:98%;
+	margin:0 10px;
+}
+table#viewdata td {
+	padding:5px; text-align:left; padding-left:10px;
+	vertical-align:middle;
+}
+
+table#viewdata tr {
+	height:30px; text-align:left;
+	background-color:#FFFFFF;
+}
+
+table#viewdata .offColor {
+	background-color:#f5f5f5;
+}
+table#viewdata .header { 
+	text-align:center;
+	line-height:25px;
+	background-image:url(../images/center-full3.png);
+	font-weight:bold;
+	border:1px solid #d6d6d6;
+}
+table#viewdata .header a{
+	color:#069;
+}
+
+table#viewdata tr.header td {
+}
+
+td.editbutton {
+text-align:right;
+}
+
+td.editbutton img {
+margin:0px 10px 0px 0px;
+}
+
+/* form @ table */
+.txtinput {
+	width:95%;
+	border:1px solid #ccc;
+	padding:5px;
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+	border-radius:5px;
+	-moz-box-shadow:0px 0px 5px #dcdcdc;
+	-webkit-box-shadow:0px 0px 5px #dcdcdc;
+	box-shadow:0px 0px 5px #dcdcdc;
+}
+
+/* css zebra */
+.csszebra1 tr:nth-child(odd) td {
+background-color:#e0e4ea;
+}
+
+
+

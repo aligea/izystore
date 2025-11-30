@@ -1,0 +1,467 @@
+/* --------------------------------------------------------------------------------------------- utk button */
+
+/*button.izy_button {
+margin-left:5px;
+margin-right:5px;
+}*/
+
+
+button, .tombol {
+cursor:pointer;
+border:none;
+}
+
+button , .tombol {
+	-moz-border-radius:5px;
+	-webkit-border-radius:5px;
+	-moz-box-shadow:0px 0px 2px rgba(0,0,0,0.4);
+	-webkit-box-shadow:0px 0px 2px rgba(0,0,0,0.4);
+
+	color:rgba(0,0,0,0.9);
+	text-shadow:1px 1px 0px rgba(255,255,255,0.8);
+	border:1px solid rgba(0,0,0,0.5);
+	
+}
+
+button:hover , .tombol:hover{
+	background:rgba(240,240,240,1);
+}
+
+button:active, button:focus , .tombol:active, .tombol:focus {
+	background:-webkit-gradient(linear,0% 100%,0% 0%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1)));
+	background:-moz-linear-gradient(bottom,rgba(255,255,255,1),rgba(185,185,185,1));
+}
+
+button:disabled, .tombol:disabled {
+	color:rgba(0,0,0,0.4);
+	text-shadow:1px 1px 0px rgba(255,255,255,0.5);
+	background:rgba(220,220,220,1);
+}
+
+/* ============================================================================================================= BACK TO ROOT BUTTON */
+button.izy_root {
+background: url(../images/but_back-to-top.png) no-repeat center; /* fallback */
+background: url(../images/but_back-to-top.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_back-to-top.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_root:hover, button.izy_root:focus {
+background: url(../images/but_back-to-top.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+/* ============================================================================================================= ADD */
+button.izy_add {
+background: url(../images/but_add.png) no-repeat center; /* fallback */
+background: url(../images/but_add.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_add.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_add:hover, button.izy_add:focus {
+background: url(../images/but_add.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+button.izy_edit {
+background: url(../images/but_edit.png) no-repeat center; /* fallback */
+background: url(../images/but_edit.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_edit.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_edit:hover {
+background: url(../images/but_edit.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= DELETE */
+
+button.izy_delete {
+background: url(../images/but_del.gif) no-repeat center; /* fallback */
+background: url(../images/but_del.gif) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_del.gif) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_delete:hover {
+background: url(../images/but_del.gif) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= SUBMIT */
+
+button.izy_submit, #izy_submit {
+background: url(../images/but_submit.png) no-repeat center; /* fallback */
+background: url(../images/but_submit.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_submit.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_submit:hover {
+background: url(../images/but_submit.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= SAVE */
+
+button.izy_save, .izy_save{
+background: url(../images/but_save2.png) no-repeat center; /* fallback */
+background: url(../images/but_save2.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_save2.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:81px;
+height:30px;
+}
+
+button.izy_save:hover, .izy_save:hover,
+button.izy_save:focus, .izy_save:focus
+ {
+background: url(../images/but_save2.png) no-repeat center	 , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= BACKGROUND */
+
+button.izy_background, .izy_background{
+background: url(../images/but_background.png) no-repeat center; /* fallback */
+background: url(../images/but_background.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_background.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:142px;
+height:30px;
+}
+
+button.izy_background:hover, .izy_background:hover,
+button.izy_background:focus, .izy_background:focus
+ {
+background: url(../images/but_background.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= VIEW */
+
+button.izy_view {
+background: url(../images/but_view.png) no-repeat center; /* fallback */
+background: url(../images/but_view.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_view.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_view:hover {
+background: url(../images/but_view.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= VIEW IMAGE */
+
+button.izy_viewimg {
+background: url(../images/but_view_img.jpg) no-repeat center; /* fallback */
+background: url(../images/but_view_img.jpg) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_view_img.jpg) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_viewimg:hover {
+background: url(../images/but_view_img.jpg) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= VIEW PRODUCT */
+
+button.izy_viewprod {
+background: url(../images/but_view_prod.png) no-repeat center; /* fallback */
+background: url(../images/but_view_prod.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_view_prod.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_viewprod:hover {
+background: url(../images/but_view_prod.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= comment */
+
+button.izy_comment {
+background: url(../images/but_comment.png) no-repeat center; /* fallback */
+background: url(../images/but_comment.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_comment.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_comment:hover {
+background: url(../images/but_comment.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= MOVE */
+
+button.izy_move {
+background: url(../images/but_move.png) no-repeat center; /* fallback */
+background: url(../images/but_move.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_move.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_move:hover {
+background: url(../images/but_move.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= BACK */
+
+button.izy_back {
+background: url(../images/but_back.png) no-repeat center; /* fallback */
+background: url(../images/but_back.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_back.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_back:hover {
+background: url(../images/but_back.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= PRODUCT TYPE */
+
+button.izy_tiprod {
+background: url(../images/but_prod_type.png) no-repeat center; /* fallback */
+background: url(../images/but_prod_type.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_prod_type.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_tiprod:hover {
+background: url(../images/but_prod_type.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= CATEGORY */
+
+button.izy_cat {
+background: url(../images/but_folder2.png) no-repeat center; /* fallback */
+background: url(../images/but_folder2.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_folder2.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_cat:hover {
+background: url(../images/but_folder2.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+button.izy_addcat {
+background: url(../images/but_add-cat.png) no-repeat center; /* fallback */
+background: url(../images/but_add-cat.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_add-cat.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_addcat:hover, button.izy_addcat:focus {
+background: url(../images/but_add-cat.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+
+/* ============================================================================================================= CATEGORY */
+
+/* ============================================================================================================= USER */
+
+button.izy_user {
+background: url(../images/but_view_user.png) no-repeat center; /* fallback */
+background: url(../images/but_view_user.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_view_user.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_user:hover {
+background: url(../images/but_view_user.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+button.izy_autuser {
+background: url(../images/but_aut_user.png) no-repeat center; /* fallback */
+background: url(../images/but_aut_user.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_aut_user.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_autuser:hover {
+background: url(../images/but_aut_user.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+
+/* ============================================================================================================= USER */
+
+/* ============================================================================================================= CROP */
+
+button.izy_crop {
+background: url(../images/but_crop.png) no-repeat 7px 10px; /* fallback */
+background: url(../images/but_crop.png) no-repeat 7px 10px, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_crop.png) no-repeat 7px 10px, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:110px;
+height:35px;
+text-align:right;
+}
+
+button.izy_crop:hover {
+background: url(../images/but_crop.png) no-repeat 7px 10px , rgba(240,240,240,1);
+}
+
+button.izy_closecrop {
+background: url(../images/but_close-crop.png) no-repeat center; /* fallback */
+background: url(../images/but_close-crop.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_close-crop.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:35px;
+height:35px;
+}
+
+button.izy_closecrop:hover {
+background: url(../images/but_close-crop.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= BROWSE */
+button.izy_browse {
+background: url(../images/but_browse.jpg) no-repeat center; /* fallback */
+background: url(../images/but_browse.jpg) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_browse.jpg) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:35px;
+height:35px;
+}
+
+button.izy_browse:hover {
+background: url(../images/but_browse.jpg) no-repeat center , rgba(240,240,240,1);
+}
+
+button.izy_browse:active {
+background: url(../images/but_close-crop.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+}
+/* ============================================================================================================= TESTIMONI */
+
+button.izy_testi {
+background: url(../images/but_viewtesti.png) no-repeat center; /* fallback */
+background: url(../images/but_viewtesti.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_viewtesti.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_testi:hover, button.izy_testi:focus {
+background: url(../images/but_viewtesti.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= PDF */
+button.izy_print {
+background: url(../images/but_pdf.png) no-repeat center; /* fallback */
+background: url(../images/but_pdf.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_pdf.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_print:hover, button.izy_print:focus {
+background: url(../images/but_pdf.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= PDF */
+button.izy_backup {
+background: url(../images/but_backup.png) no-repeat center; /* fallback */
+background: url(../images/but_backup.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_backup.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_backup:hover, button.izy_backup:focus {
+background: url(../images/but_backup.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= NEWSLETTER */
+/* button newsletter */
+button.izy_newsletter {
+background: url(../images/but_newsletter.png) no-repeat center; /* fallback */
+background: url(../images/but_newsletter.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_newsletter.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_newsletter:hover, 
+button.izy_newsletter:focus {
+background: url(../images/but_newsletter.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* write newsletter */
+button.izy_wrtnewsletter {
+background: url(../images/but_wrtnewsletter.png) no-repeat center; /* fallback */
+background: url(../images/but_wrtnewsletter.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_wrtnewsletter.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_wrtnewsletter:hover, 
+button.izy_wrtnewsletter:focus {
+background: url(../images/but_wrtnewsletter.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* ============================================================================================================= EXPORT - IMPORT CSV - XLS */
+/* CSV */
+button.izy_exp-csv {
+background: url(../images/but_exp-csv.png) no-repeat center; /* fallback */
+background: url(../images/but_exp-csv.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_exp-csv.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_exp-csv:hover, button.izy_exp-csv:focus {
+background: url(../images/but_exp-csv.png) no-repeat center , rgba(240,240,240,1);
+}
+
+button.izy_imp-csv {
+background: url(../images/but_imp-csv.png) no-repeat center; /* fallback */
+background: url(../images/but_imp-csv.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_imp-csv.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_imp-csv:hover, button.izy_imp-csv:active {
+background: url(../images/but_imp-csv.png) no-repeat center , rgba(240,240,240,1);
+}
+
+/* XLS */
+button.izy_exp-xls {
+background: url(../images/but_exp-xls.png) no-repeat center; /* fallback */
+background: url(../images/but_exp-xls.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_exp-xls.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_exp-xls:hover, button.izy_exp-xls:focus {
+background: url(../images/but_exp-xls.png) no-repeat center , rgba(240,240,240,1);
+}
+
+button.izy_imp-xls {
+background: url(../images/but_imp-xls.png) no-repeat center; /* fallback */
+background: url(../images/but_imp-xls.png) no-repeat center, -moz-linear-gradient(top,rgba(255,255,255,1),rgba(185,185,185,1)); /* FF3.6 */
+background: url(../images/but_imp-xls.png) no-repeat center, -webkit-gradient(linear,0% 0%,0% 100%,from(rgba(255,255,255,1)),to(rgba(185,185,185,1))); /* Saf4+, Chrome */
+width:30px;
+height:30px;
+}
+
+button.izy_imp-xls:hover, button.izy_imp-xls:focus {
+background: url(../images/but_imp-xls.png) no-repeat center , rgba(240,240,240,1);
+}
+
+
+
+/* --------------------------------------------------------------------------------------------- utk button */
+

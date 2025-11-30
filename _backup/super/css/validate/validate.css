@@ -1,0 +1,13 @@
+label.error
+{
+font-size:11px;
+background-color:#000;
+color:#FFFFFF;
+padding:3px;
+margin-left:5px;
+text-align:left;
+
+-moz-border-radius: 4px;
+-webkit-border-radius: 4px;
+}
+
